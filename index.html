@@ -405,6 +405,50 @@
       line-height: 1.65;
     }
 
+    #links .socials { margin-top: 0; }
+    #links .socials a {
+      min-width: 0;
+      border-color: var(--line);
+      color: var(--ink);
+    }
+    #links .socials a:hover,
+    #links .socials a:focus-visible {
+      color: var(--paper);
+      border-color: var(--red);
+      background: var(--red);
+    }
+
+    #links .contact-heading { margin-top: 26px; }
+    .professional-contact {
+      display: grid;
+      gap: 10px;
+    }
+    .professional-contact a {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 13px 14px;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      font-size: 14px;
+      line-height: 1.4;
+      transition: .2s ease;
+    }
+    .professional-contact a span:first-child {
+      color: var(--red);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .professional-contact a:hover,
+    .professional-contact a:focus-visible {
+      border-color: var(--red);
+      background: rgba(150,29,32,.06);
+    }
+
     @media (max-width: 980px) {
       .shell { grid-template-columns: 58px minmax(0, 1fr); }
       .rail { width: 58px; }
@@ -517,8 +561,19 @@
             <h3>Canais oficiais</h3>
             <div class="socials">
               <a href="https://www.instagram.com/maykoncampos_oficial" target="_blank" rel="noreferrer">Instagram</a>
-              <a href="https://whatsapp.com/channel/0029VbDh1qKGZNCnFiCOwd2C" target="_blank" rel="noreferrer">WhatsApp</a>
+              <a href="https://whatsapp.com/channel/0029VbDh1qKGZNCnFiCOwd2C" target="_blank" rel="noreferrer">Canal WhatsApp</a>
               <a href="https://www.facebook.com/share/1A8aLNWpAM/" target="_blank" rel="noreferrer">Facebook</a>
+            </div>
+            <h3 class="contact-heading">Contato profissional</h3>
+            <div class="professional-contact">
+              <a href="mailto:maykoncampos13@icloud.com">
+                <span>Enviar e-mail</span>
+                <span>maykoncampos13@icloud.com</span>
+              </a>
+              <a href="https://wa.me/5534984274274" target="_blank" rel="noopener noreferrer">
+                <span>Conversar no WhatsApp</span>
+                <span>+55 (34) 98427-4274</span>
+              </a>
             </div>
           </div>
         </div>
