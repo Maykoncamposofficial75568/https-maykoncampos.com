@@ -218,6 +218,8 @@
       content: "";
       position: absolute;
       inset: 0;
+      z-index: 2;
+      pointer-events: none;
       opacity: .14;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
       mix-blend-mode: soft-light;
@@ -229,16 +231,18 @@
       border: 1px solid rgba(255, 255, 255, .2);
     }
 
-    .portrait-art {
+    .portrait-photo {
       position: absolute;
-      width: 86%;
-      height: 82%;
-      left: 7%;
-      bottom: -4%;
-      filter: drop-shadow(0 26px 28px rgba(27, 3, 5, .32));
+      inset: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      display: block;
     }
 
-    .portrait-art svg { width: 100%; height: 100%; }
+    .portrait-frame { z-index: 3; pointer-events: none; }
 
     .portrait-tag {
       position: absolute;
@@ -246,6 +250,7 @@
       right: 28px;
       bottom: 32px;
       width: 138px;
+      background: rgba(28, 10, 12, .58);
       padding: 10px 12px;
       border: 1px solid rgba(255,255,255,.5);
       color: white;
@@ -417,7 +422,7 @@
         display: flex;
         flex-direction: column-reverse;
       }
-      .portrait { min-height: 68vh; }
+      .portrait { min-height: 0; aspect-ratio: 1 / 1; }
       .hero-copy { min-height: 64vh; padding: 24px 20px 30px; }
       .title-wrap { margin: 48px 0; }
       h1 { font-size: clamp(58px, 20vw, 82px); }
@@ -467,38 +472,10 @@
           </footer>
         </div>
 
-        <div class="portrait" role="img" aria-label="Retrato artístico de Maykon Campos">
-          <div class="portrait-frame"></div>
+        <div class="portrait">
+          <img class="portrait-photo" src="IMG_8943.png" alt="Retrato oficial de Maykon Campos" width="1254" height="1254" fetchpriority="high">
+          <div class="portrait-frame" aria-hidden="true"></div>
           <div class="portrait-number">Est. 2003</div>
-          <div class="portrait-art" aria-hidden="true">
-            <svg viewBox="0 0 600 760" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <ellipse cx="322" cy="704" rx="260" rx2="0" ry="70" fill="#250D11" opacity=".5"/>
-              <path d="M122 760C128 635 174 573 262 548H380C468 573 514 635 520 760H122Z" fill="#151720"/>
-              <path d="M221 510C224 578 205 602 145 626L72 760H540L472 626C412 602 394 578 397 510H221Z" fill="#191B25"/>
-              <path d="M235 452H387V572C367 624 255 624 235 572V452Z" fill="#B95D50"/>
-              <path d="M196 257C196 127 276 74 369 91C456 107 490 191 463 316L425 486C410 530 377 551 320 552C263 552 223 531 206 487L171 341C161 307 171 281 196 257Z" fill="#C97462"/>
-              <path d="M195 260C201 151 264 92 355 88C436 84 480 139 471 226C431 194 384 172 315 177C264 181 220 211 195 260Z" fill="#24191B"/>
-              <path d="M196 220C160 178 185 103 251 66C305 36 397 29 448 68C423 28 347 7 281 25C199 47 140 113 154 190C164 227 196 257 226 267L196 220Z" fill="#1B1517"/>
-              <path d="M213 165C189 145 184 119 198 94C213 67 252 52 295 48C244 65 214 95 213 165Z" fill="#342327"/>
-              <path d="M229 278C242 264 264 263 280 276" stroke="#3A2424" stroke-width="7" stroke-linecap="round"/>
-              <path d="M348 276C365 263 388 264 401 278" stroke="#3A2424" stroke-width="7" stroke-linecap="round"/>
-              <path d="M228 289C245 302 268 302 282 289" stroke="#1C1718" stroke-width="8" stroke-linecap="round"/>
-              <path d="M347 289C363 302 386 302 401 289" stroke="#1C1718" stroke-width="8" stroke-linecap="round"/>
-              <ellipse cx="257" cy="294" rx="7" ry="9" fill="#171416"/>
-              <ellipse cx="373" cy="294" rx="7" ry="9" fill="#171416"/>
-              <path d="M318 296C310 325 304 354 300 382C313 389 329 389 340 381" stroke="#9B4D43" stroke-width="6" stroke-linecap="round"/>
-              <path d="M270 420C300 440 345 440 375 417C366 458 342 480 322 480C300 480 278 458 270 420Z" fill="#FFF4DF"/>
-              <path d="M271 420C301 433 344 433 374 417" stroke="#7A302D" stroke-width="5"/>
-              <path d="M286 427C317 438 344 435 361 424" stroke="#F2B7A6" stroke-width="3"/>
-              <path d="M185 326C156 323 149 347 155 374C162 405 183 414 210 400L185 326Z" fill="#B85E51"/>
-              <path d="M432 326C461 323 468 347 462 374C455 405 434 414 407 400L432 326Z" fill="#B85E51"/>
-              <path d="M225 513C250 539 275 556 321 561C282 595 240 626 195 650C174 593 192 545 225 513Z" fill="#E0A08F"/>
-              <path d="M397 510C374 538 349 555 321 561C359 596 404 628 449 650C471 593 429 539 397 510Z" fill="#E0A08F"/>
-              <path d="M211 478C198 509 178 540 155 558" stroke="#6E3030" stroke-width="5" opacity=".45"/>
-              <path d="M407 478C420 509 440 540 463 558" stroke="#6E3030" stroke-width="5" opacity=".45"/>
-              <path d="M122 760C128 635 174 573 262 548L321 637L380 548C468 573 514 635 520 760H122Z" fill="#181A24"/>
-            </svg>
-          </div>
           <div class="portrait-tag">Cantor · Compositor<br>MSC Music Records</div>
         </div>
       </section>
@@ -550,3 +527,4 @@
   </div>
 </body>
 </html>
+
