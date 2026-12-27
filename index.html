@@ -504,7 +504,8 @@
       .discography-heading { padding: 58px 24px 44px; border-right: 0; }
       .catalog { grid-template-columns: 1fr; padding: 54px 24px 64px; }
     }
-  </style>
+  #painel{background:#090909;padding:clamp(14px,5vw,70px);color:#eee;font:16px/1.65 Arial,sans-serif;letter-spacing:normal;text-transform:none}#painel .mcbox{margin:auto;max-width:850px;padding:clamp(16px,4vw,42px);background:linear-gradient(155deg,#302415,#131313 39%);border:1px solid #58462c;border-radius:24px}#painel .mchead,#painel .mcnav{display:flex;align-items:center;flex-wrap:wrap;gap:16px}#painel img{border-radius:50%;object-fit:cover;border:2px solid #dfbf85}#painel h2,#painel h3{font:normal clamp(30px,5vw,52px)/1.15 Georgia;margin:8px 0;letter-spacing:-1px;color:#fff}#painel h3{font-size:25px;color:#ebce96;margin:24px 0 16px}#painel a,#painel dt,#painel summary{color:#edc986;cursor:pointer}#painel .mcline{display:block;padding:10px;border-bottom:1px solid #45403a}#painel p{font:inherit;margin:16px 0}#painel small{color:#ceba98;font-size:12px}#painel .mcnav{gap:7px;margin:24px 0}#painel button{font:14px Arial;border-radius:28px;padding:12px 15px;color:white;background:#272727;border:1px solid #514331;cursor:pointer}#painel button[aria-pressed=true]{background:#ebc788;color:#16110b}#painel dt{margin-top:12px;font-size:14px}#painel dd{margin:0}#painel [hidden]{display:none!important}
+</style>
 </head>
 <body>
   <div class="shell">
@@ -529,7 +530,7 @@
           <div class="title-wrap">
             <div class="eyebrow">Artista independente</div>
             <h1 id="hero-title">Maykon <span>Campos</span></h1>
-            <p class="intro">Cantor e compositor de sons que atravessam pop, rock, rap e funk brasileiro.</p>
+            <p class="intro">Cantor e compositor de sons que atravessam pop, rock, rap e funk brasileiro.<br><a href="#painel" style="display:inline-block;margin-top:12px;text-decoration:underline">Abrir painel artístico ↗</a></p>
           </div>
 
           <footer class="hero-footer">
@@ -546,7 +547,25 @@
         </div>
       </section>
 
-      <section class="bio" id="bio" aria-labelledby="bio-title">
+      <section id="painel" aria-label="Painel artístico de Maykon Campos">
+<div class="mcbox"><div class="mchead"><img src="IMG_8943.png" alt="Maykon Campos" width="116" height="116"><div><small>MSC MUSIC RECORDS</small><h2>Maykon Campos</h2>Cantor e compositor · Araguari, MG</div></div>
+<div class="mcnav"><button type="button" aria-pressed="true" onclick="const p=this.closest('section');p.querySelectorAll('article').forEach((a,i)=>a.hidden=i!==0);p.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===this))">Visão geral</button><button type="button" aria-pressed="false" onclick="const p=this.closest('section');p.querySelectorAll('article').forEach((a,i)=>a.hidden=i!==1);p.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===this))">Discografia</button><button type="button" aria-pressed="false" onclick="const p=this.closest('section');p.querySelectorAll('article').forEach((a,i)=>a.hidden=i!==2);p.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===this))">Perfis</button><button type="button" aria-pressed="false" onclick="const p=this.closest('section');p.querySelectorAll('article').forEach((a,i)=>a.hidden=i!==3);p.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===this))">Na mídia</button></div>
+<article><h3>Perfil artístico</h3><p class="lead">Maykon Campos, nome artístico de Maycon Johnson Neves de Campos, nasceu em 11 de fevereiro de 2003, em Uberlândia, Minas Gerais. É cantor, compositor, artista independente brasileiro e fundador da gravadora MSC Music Records.</p>
+          <p>Radicado em Araguari, Minas Gerais, desenvolve projetos musicais que exploram o pop, funk brasileiro, rap, rock e música eletrônica. Também atua sob o nome artístico MC Icekon.</p>
+          <p>Sua discografia inclui os álbuns MANI MANI, Noites Frias e Paradise of Intimacy: Thousands of Years, além dos singles BILLIEY, Andando de Camelô e Sétimo Momento.</p>
+          <p>Em 2026, integrou a liderança do Coral Esperança do Mundo de Uberlândia como vice-responsável pelo Departamento de Estudo, conforme registrado pelo <a style="color:inherit;text-decoration:underline" href="https://brasilseikyo.com.br/central-de-noticias/noticia/999565809">Brasil Seikyo</a>.</p>
+          <details lang="en"><summary style="cursor:pointer;padding:1em 0">English</summary><p>Maykon Campos, born Maycon Johnson Neves de Campos on February 11, 2003, in Uberlândia, Minas Gerais, is a Brazilian independent singer, songwriter and founder of MSC Music Records.</p>
+          <p>Based in Araguari, Brazil, his musical work spans pop, Brazilian funk, rap, rock and electronic music. He also performs under the stage name MC Icekon.</p>
+          <p>His discography includes MANI MANI, Noites Frias and Paradise of Intimacy: Thousands of Years.</p>
+          <p>In 2026, he joined the leadership of the Coral Esperança do Mundo in Uberlândia as deputy head of its Study Department.</p></details>
+          <details lang="es"><summary style="cursor:pointer;padding:1em 0">Español</summary><p>Maykon Campos, nacido Maycon Johnson Neves de Campos el 11 de febrero de 2003 en Uberlândia, Minas Gerais, es un cantante, compositor y artista independiente brasileño, fundador de MSC Music Records.</p>
+          <p>Radicado en Araguari, Brasil, desarrolla proyectos musicales de pop, funk brasileño, rap, rock y música electrónica. También utiliza el nombre artístico MC Icekon.</p>
+          <p>En 2026, pasó a formar parte del equipo directivo del Coral Esperança do Mundo de Uberlândia como subresponsable del Departamento de Estudios.</p></details><dl><dt>Nome completo</dt><dd>Maycon Johnson Neves de Campos</dd><dt>Nascimento</dt><dd>11 de fevereiro de 2003 · Uberlândia, MG</dd><dt>Nacionalidade</dt><dd>Brasileira</dd><dt>Também conhecido como</dt><dd>MC Icekon e Maykoncampos</dd><dt>Gravadora</dt><dd>MSC Music Records</dd><dt>Idiomas musicais</dt><dd>Português, inglês, espanhol e árabe</dd></dl></article>
+<article hidden><h3>Álbuns selecionados</h3><a class="mcline" href="https://open.spotify.com/search/Maykoncampos%20MANI%20MANI">MANI MANI ↗</a><a class="mcline" href="https://open.spotify.com/search/Maykoncampos%20Noites%20Frias">Noites Frias ↗</a><a class="mcline" href="https://open.spotify.com/search/Maykoncampos%20Paradise%20of%20Intimacy%3A%20Thousands%20of%20Years">Paradise of Intimacy: Thousands of Years ↗</a><h3>Músicas</h3><a class="mcline" href="https://open.spotify.com/search/Maykoncampos%20BILLIEY">BILLIEY ↗</a><a class="mcline" href="https://open.spotify.com/search/Maykoncampos%20Andando%20de%20Camel%C3%B4">Andando de Camelô ↗</a><a class="mcline" href="https://open.spotify.com/search/Maykoncampos%20S%C3%A9timo%20Momento">Sétimo Momento ↗</a><a class="mcline" href="https://open.spotify.com/search/Maykoncampos%20MANI%20MANI">MANI MANI ↗</a><a class="mcline" href="https://open.spotify.com/search/Maykoncampos%20Fada%20Madrugada">Fada Madrugada ↗</a><a class="mcline" href="https://open.spotify.com/search/Maykoncampos%20Lua%20Clara%20no%20C%C3%A9u">Lua Clara no Céu ↗</a><p>Selecione um título para buscar no Spotify.</p></article>
+<article hidden><h3>Perfis e redes sociais</h3><a class="mcline" href="https://open.spotify.com/artist/5kgME4Pd4AZIMaGjzjVM4C">Spotify ↗</a><a class="mcline" href="https://www.youtube.com/@maykoncamposoficial">YouTube ↗</a><a class="mcline" href="https://www.instagram.com/maykoncampos_oficial/">Instagram ↗</a><a class="mcline" href="https://www.facebook.com/share/1JvVABvt3P/">Facebook ↗</a><a class="mcline" href="https://soundcloud.com/maykon-campos-official">SoundCloud ↗</a><a class="mcline" href="https://music.apple.com/br/artist/maykoncampos/1630259430">Apple Music ↗</a><a class="mcline" href="https://whatsapp.com/channel/0029VbDh1qKGZNCnFiCOwd2C">WhatsApp ↗</a><a class="mcline" href="https://musicpro.live/artist/maykoncampos">MusicPro ↗</a><a class="mcline" href="https://linktr.ee/maykoncampos13">Linktree ↗</a><a class="mcline" href="https://mscmusicrecords.github.io/Mscmusicrecords/">MSC Music Records ↗</a></article>
+<article hidden><h3>Brasil Seikyo · 18 de novembro de 2026</h3><p>A reportagem sobre a fundação do Coral Esperança do Mundo em Uberlândia cita Maykon Jhonson Neves como vice-responsável pelo Departamento de Estudo. O artista confirmou ser a pessoa mencionada.</p><a href="https://brasilseikyo.com.br/central-de-noticias/noticia/999565809">Ler reportagem ↗</a></article>
+<p><a href="https://www.google.com/search?kgmid=/g/11s3cpst05&amp;hl=pt-BR">Consultar na Pesquisa Google ↗</a></p><small>Painel independente do artista, sem vínculo com o Google.</small></div></section>
+<section class="bio" id="bio" aria-labelledby="bio-title">
         <div class="bio-heading">
           <div class="label">Sobre o artista</div>
           <h2 id="bio-title">Minha <em>história</em></h2>
